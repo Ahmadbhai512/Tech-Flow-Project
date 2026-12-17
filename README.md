@@ -39,8 +39,8 @@ promotion rates, while HR is highest at around 15.2%.
   explain the difference in promotions.
 
 ## Dashboard Preview
-![Employee Overview](images/overview.png)
-![Performance Insights](images/performance.png)
+![Employee Overview](images/overview.PNG)
+![Performance Insights](images/performance.PNG)
 
 ## Tools Used
 Excel for data preparation and Power BI for modeling, DAX and
